@@ -1,6 +1,6 @@
 # CodexTimer5h
 
-[![Tests](https://github.com/zoxknez/CodexTimer5h/actions/workflows/tests.yml/badge.svg)](https://github.com/zoxknez/CodexTimer5h/actions/workflows/tests.yml)
+[![Offline tests](https://img.shields.io/badge/offline_tests-22-28665a)](#development)
 ![Python 3.10 or later](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 
 A desktop countdown for your five-hour Codex allowance. See how much usage you have left, get a reminder before reset and let a small GPT-6 Luna request start the next window.
@@ -60,6 +60,6 @@ The first command installs a per-user login job. Use the second to reopen the pa
 python -B -m unittest discover -s src -v
 ```
 
-The tests run offline with temporary state and mocked model calls. The monitor lives in [src/timer.py](src/timer.py) and the panel in [src/panel.pyw](src/panel.pyw). The optional [icon generator](tools/icon.py) uses Pillow. The repository includes the generated icon.
+The tests run offline with temporary state and mocked model calls. Maintainers can run the [three-platform test workflow](https://github.com/zoxknez/CodexTimer5h/actions/workflows/tests.yml) manually when GitHub Actions is available. The monitor lives in [src/timer.py](src/timer.py) and the panel in [src/panel.pyw](src/panel.pyw). The optional [icon generator](tools/icon.py) uses Pillow. The repository includes the generated icon.
 
 Independent community project. OpenAI does not maintain or endorse it.
